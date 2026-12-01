@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,26 +12,120 @@
 
   <body>
     <main class="home">
-      <h1>NCT Music</h1>
-      
-      <p>Choose your unit</p>
 
-      <div class="unit-container">
+      <!--Profile-->
+      <section class="profile">
+
+        <div class="profile-image">
+          <image src="images/yuno.jpg" alt="Yuno">
+        </div>
+
+        <div> 
+          <p>Hello,</p>
+          <h2>Yuno</h2>
+        </div>
         
-        <button class="unit-card">
-        <h2>NCT 127</h2>
-        <p>NEO Culture Technology</p>
-        </button>
+      </section>
 
-        <button class="unit-card">
-        <h2>NCT DREAM</h2>
-        <p>DREAM Together</p>
-        </button>
+
+      <!--Now Listening-->
+      <section class="now-listening">
+
+        <h2>Now Listening </h2>
+
+        <img
+          src="images/kick-it.jpg"
+          alt="Kick It album cover"
+          class="album-cover"
+        >
+
+        <h3>Kick It</h3>
+        <p>Nct 127</p>
+
+
+        <!--Progress bar-->
+        <div class="progress">
+
+          <span>00.00</span>
+
+          <input
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+          >
+        <span>3:53</span>
 
       </div>
 
-    </main>
 
-    <script src="script.js"></script>
-  </body>
+      <!-- Music controls -->
+      <div class="controls">
+
+        <button>⏮</button>
+        <button>▶</button>
+        <button>⏭</button>
+
+      </div>
+
+    </section>
+
+
+    <!-- Neo City -->
+    <section class="neo-city">
+
+      <h2>Neo city</h2>
+      <p>NCT 127</p>
+
+
+      <div class="recommendation">
+
+        <img
+          src="images/nct127.jpg"
+          alt="NCT 127"
+        >
+
+
+        <div>
+
+          <h3>Recommended Song</h3>
+
+          <div class="song">
+            <span>Kick It</span>
+            <span>3:53</span>
+          </div>
+
+          <div class="song">
+            <span>Cherry Bomb</span>
+            <span>3:56</span>
+          </div>
+
+          <div class="song">
+            <span>Regular</span>
+            <span>3:37</span>
+          </div>
+
+          <div class="song">
+            <span>Favorite (Vampire)</span>
+            <span>3:31</span>
+          </div>
+
+          <div class="song">
+            <span>Fact Check</span>
+            <span>3:04</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
 </html>
+      

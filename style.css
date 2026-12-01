@@ -21,7 +21,7 @@ body {
 }
 
 .unit-card {
-  width: 220px;
+  flex: 0 0 220px;
   height: 150px;
   padding: 25px;
   border: none;
